@@ -1,0 +1,116 @@
+<!-- Top Bar -->
+<div class="max-w-[1320px] py-2 mx-auto px-4">
+    <div class="bg-[#063e5f] text-white text-center py-2 rounded-full">
+    <p class="text-sm font-medium">
+        CALL NOW:
+        <a href="tel:3056691480">305-669-1480</a>
+    </p>
+
+    </div>
+</div>
+
+<div class="border-b border-gray-500 w-full xl:max-w-[1320px] mx-auto"></div>
+
+<!-- Navbar -->
+<header class="bg-white max-w-[1250px] mx-auto">
+    <div class="container mx-auto flex items-center justify-between py-3 px-4">
+
+        <!-- Logo & Links-->
+        <div class="flex justify-center items-center gap-12">
+        <div class="flex items-center">
+            <a href="./index.html" class="block">
+                <img src="./src/assets/logo.png" alt="Logo" class="h-22 w-auto">
+            </a>
+        </div>
+
+
+        <nav class="hidden md:flex space-x-14 font-semibold">
+            <a href="./index.html" class="">Home</a>
+
+            <!-- Dropdown Example -->
+            <div class="relative group">
+                <a href="./services.html" class="flex items-center">
+                    Services
+                    <svg class="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </a>
+
+                <div class="absolute hidden group-hover:block bg-white shadow-md rounded-md mt-2 w-55">
+                    <a href="./closing.html" class="block px-4 py-2 hover:bg-gray-100">Closing</a>
+                    <a href="./title.html" class="block px-4 py-2 hover:bg-gray-100">Title Service</a>
+                    <a href="./deed-document.html" class="block px-4 py-2 hover:bg-gray-100">Deed & Document</a>
+                    <a href="./escrow-fund.html" class="block px-4 py-2 hover:bg-gray-100">Escrow & Fund Services</a>
+                </div>
+            </div>
+        </nav>
+        </div>
+
+        <!-- Icons -->
+        <div class="hidden md:flex space-x-3">
+            <a href="#" class="p-2 bg-gray-100 rounded-full shadow-xl hover:bg-gray-200">
+                <!-- user icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M5.121 17.804A13.938 13.938 0 0112 15c2.21 0 4.295.478 6.121 1.324M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+            </a>
+            <a href="#" class="p-2 bg-gray-100 rounded-full shadow-xl hover:bg-gray-200">
+                <!-- email icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M16 12a4 4 0 10-8 0 4 4 0 008 0zm0 0v1.5a2.5 2.5 0 005 0V12a9 9 0 10-18 0v1.5a2.5 2.5 0 005 0V12" />
+                </svg>
+            </a>
+            <a href="#" class="p-2 bg-gray-100 rounded-full shadow-xl hover:bg-gray-200">
+                <!-- phone icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M3 5h2l3.6 7.59-1.35 2.45A1 1 0 008 17h12v-2H9.42l.93-1.67h7.65a1 1 0 00.92-.62l3.58-7.16A1 1 0 0021 5H3z" />
+                </svg>
+            </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="menu-btn" class="md:hidden p-2 rounded focus:outline-none">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+        </button>
+
+    </div>
+
+    <!-- Mobile Nav (hidden by default) -->
+<div id="mobile-menu"
+    class="fixed top-0 left-0 h-full w-64 bg-white shadow-lg transform -translate-x-full transition-transform duration-300 md:hidden z-50">
+    <nav class="flex flex-col p-6 space-y-4 text-gray-700 font-medium">
+        <a href="./services.html" class="hover:text-blue-600">Home</a>
+
+        <div class="relative">
+            <!-- Button -->
+            <button onclick="document.getElementById('servicesDropdown').classList.toggle('hidden')"
+                class="flex items-center hover:text-blue-600 focus:outline-none">
+                Services
+                <svg class="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                </svg>
+            </button>
+        
+            <!-- Dropdown -->
+            <div id="servicesDropdown" class="absolute left-0 mt-2 hidden w-40 rounded-md bg-white shadow-lg">
+                <a href="./closing.html" class="block px-4 py-2 text-sm hover:bg-gray-100">closing</a>
+                <a href="./title.html" class="block px-4 py-2 text-sm hover:bg-gray-100">title Service</a>
+                <a href="./deed-document.html" class="block px-4 py-2 text-sm hover:bg-gray-100">Deed & Document</a>
+                <a href="./escrow-fund.html" class="block px-4 py-2 text-sm hover:bg-gray-100">Escrow & Fund</a>
+            </div>
+        </div>
+
+
+    </nav>
+</div>
+
+</header>

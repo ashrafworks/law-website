@@ -1,0 +1,368 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="/src/style.css" rel="stylesheet">
+</head>
+
+<body class="Raleway">
+  <!-- Header will be injected here -->
+  <div id="header"></div>
+
+  <!-- 1st sec -->
+  <section class="max-w-[1250px] mx-auto px-4  my-4">
+    <div
+      class="bg-[url('/src/assets/bg-banner.png')] bg-cover bg-center rounded-2xl px-2 py-4 sm:p-10 md:p-16 lg:p-20 text-white">
+      <div class="grid grid-cols-1 lg:grid-cols-[50%_45%] gap-6 items-center">
+
+        <!-- Left Content -->
+        <div>
+          <h2 class="text-4xl font-semibold text-white drop-shadow-[3px_3px_15px_#009AFF]">
+            A Legal Companion and Title <br class="hidden md:block" />
+            Partner, from Start to Closing.
+          </h2>
+          <p class="mt-4 text-gray-300 text-lg font-semibold">
+            Expert legal advice, personalized solutions, and dedicated representation you can rely on.
+          </p>
+
+          <!-- Online Lawyers -->
+          <div class="flex items-center mt-6 space-x-3">
+            <div class="flex -space-x-2">
+              <img class="w-10 h-10 rounded-full border-2 border-white-900"
+                src="https://randomuser.me/api/portraits/men/32.jpg" alt="lawyer" />
+              <img class="w-10 h-10 rounded-full border-2 border-white-900"
+                src="https://randomuser.me/api/portraits/women/44.jpg" alt="lawyer" />
+              <img class="w-10 h-10 rounded-full border-2 border-white-900"
+                src="https://randomuser.me/api/portraits/men/12.jpg" alt="lawyer" />
+            </div>
+            <span class="text-white-400 font-medium">+121 Lawyers are online</span>
+          </div>
+
+          <!-- Button -->
+          <button
+            class="mt-6 bg-white text-gray-900 font-semibold px-6 py-3 rounded-full shadow-md hover:bg-[var(--primary-color)] hover:text-white transition-all duration-300 cursor-pointer">
+            Get A Free Consultation
+          </button>
+        </div>
+
+        <!-- Right Content -->
+        <div class="bg-white text-gray-900 py-4 px-2 sm:p-8 rounded-2xl shadow-[3px_3px_15px_#009AFF]">
+          <h3 class="text-[30px] font-semibold mb-6">Schedule your Free Consultation today</h3>
+
+          <!-- Form Section -->
+          <div class="">
+            <form class="space-y-6">
+              <!-- Name Field -->
+              <div class="flex items-start space-x-4">
+                <div class="flex-1 relative">
+                  <!-- Admin (inside input) -->
+                  <span class="absolute inset-y-0 left-0 flex items-center pl-3">
+                    <img src="./src/assets/admin.png" alt="Admin" class="w-8 h-8 rounded-full">
+                  </span>
+
+                  <!-- Input Field -->
+                  <input type="text" placeholder="Full name"
+                    class="w-full pl-12 pr-4 py-3 border border-gray-300 rounded-full focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition">
+                </div>
+              </div>
+
+              <!-- Mobile Field -->
+              <div class="flex items-start space-x-4">
+                <div class="flex-1 relative">
+                  <!-- Admin (inside input) -->
+                  <span class="absolute inset-y-0 left-0 flex items-center pl-3">
+                    <img src="./src/assets/phone.png" alt="Admin" class="w-8 h-8 rounded-full">
+                  </span>
+
+                  <!-- Input Field -->
+                  <input type="text" placeholder="Mobile"
+                    class="w-full pl-12 pr-4 py-3 border border-gray-300 rounded-full focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition">
+                </div>
+              </div>
+
+              <!-- Email Field -->
+              <div class="flex items-start space-x-4">
+                <div class="flex-1 relative">
+                  <!-- Admin (inside input) -->
+                  <span class="absolute inset-y-0 left-0 flex items-center pl-3">
+                    <img src="./src/assets/mail.png" alt="Admin" class="w-8 h-8 rounded-full">
+                  </span>
+
+                  <!-- Input Field -->
+                  <input type="text" placeholder="E-mail"
+                    class="w-full pl-12 pr-4 py-3 border border-gray-300 rounded-full focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition">
+                </div>
+              </div>
+
+              <!-- Service Field -->
+              <div class="flex items-start space-x-4">
+                <div class="flex-1 relative">
+                  <!-- Service Icon (inside select left side) -->
+                  <span class="absolute inset-y-0 left-0 flex items-center pl-3">
+                    <img src="./src/assets/service.png" alt="Service" class="w-8 h-8 rounded-full">
+                  </span>
+
+                  <!-- Select Field -->
+                  <select
+                    class="w-full pl-12 pr-10 py-3 border border-gray-300 rounded-full focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition appearance-none">
+                    <option value="" disabled selected>Select a service</option>
+                    <option value="consultation">Business Consultation</option>
+                    <option value="design">UI/UX Design</option>
+                    <option value="development">Web Development</option>
+                    <option value="marketing">Digital Marketing</option>
+                  </select>
+
+                  <!-- Custom Dropdown Arrow -->
+                  <span class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none">
+                    <svg class="w-5 h-5 text-gray-500" fill="none" stroke="currentColor" stroke-width="2"
+                      viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                    </svg>
+                  </span>
+                </div>
+              </div>
+
+
+              <!-- Submit Button -->
+              <div class="pt-4">
+                <button type="submit"
+                  class="w-full bg-[var(--primary-color)] text-white font-bold py-4 px-6 rounded-full shadow-md hover:shadow-lg transform hover:-translate-y-0.5 transition duration-200 flex items-center justify-center">
+                  <span>Urgent</span>
+                  <i class="fas fa-arrow-right ml-2"></i>
+                </button>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+  </section>
+
+  <!-- 2nd sec -->
+  <section class="px-4 my-14 max-w-[1250px] mx-auto">
+    <div class=" items-center justify-center flex gap-12 md:flex-row flex-col-reverse">
+
+      <!-- Left Content -->
+      <div class="md:w-[50%] ">
+        <img src="./src/assets/2bg.png" alt="" class="lg:h-134">
+      </div>
+
+      <!-- right -->
+      <div class="md:w-[50%]">
+        <button
+          class="mb-4 bg-[var(--primary-color)] text-white font-semibold px-6 py-3 rounded-full shadow-md hover:bg-black hover:text-white transition-all duration-300 cursor-pointer">
+          About Us
+        </button>
+
+        <h2 class="heading">
+          Guiding You Through Complex Legal Paths
+        </h2>
+        <p class="text">
+          Helping to overcome and ease the legal burden" means providing support, guidance, and resources to individuals
+          or
+          organizations facing complex legal challenges. Legal processes can often be overwhelming, time-consuming, and
+          stressful,
+          especially for those unfamiliar with the system. By offering expert advice, clear communication, and practical
+          solutions, this approach aims to simplify legal procedures, reduce confusion, and empower people to make
+          informed
+          decisions. Ultimately, it ensures that justice becomes more accessible and less intimidating, allowing
+          individuals
+          to
+          focus on resolving their issues with confidence and peace of mind.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 3rd sec -->
+  <section class="max-w-[1250px] mx-auto px-4 my-14">
+    <div class="space-y-12">
+      <div>
+        <p class="text mt-[10px] text-center">
+          Helping to overcome and ease the legal burden begins with clarity and support. Complex processes often feel
+          overwhelming, but with the right guidance, challenges become manageable. Structured assistance ensures that
+          every
+          step
+          is simplified, reducing stress and confusion. Empowering individuals through clear communication and practical
+          solutions
+          builds confidence and trust. This approach transforms legal complexities into organized pathways, making
+          justice
+          accessible and approachable for all.
+        </p>
+      </div>
+      <div class="text-center">
+        <p class="text mt-[10px] mx-auto text-center">
+          Through personalized strategies and expert insight, the weight of legal obligations becomes lighter. Every
+          detail
+          is
+          addressed with care, ensuring that rights are protected and solutions are within reach. By fostering
+          understanding
+          and
+          providing steady direction, the legal journey shifts from intimidating to achievable. The goal is to replace
+          uncertainty
+          with assurance, making the process seamless and efficient for every individual in need.
+        </p>
+        <button
+          class="mt-6 pri-btn">
+          Get A Free Consultation
+        </button>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- 4th sec -->
+  <section class="mb-14 max-w-[1250px] mx-auto">
+    <div class="container mx-auto text-center">
+
+      <!-- Heading -->
+      <div class="mb-10">
+        <h2 class="heading">
+          Our Partners
+        </h2>
+      </div>
+
+      <!-- Logos -->
+      <div class="grid grid-cols-2 gap-8 md:grid-cols-5 items-center">
+        <img src="./src/assets/national-title.png" alt="Fidelity National Title" class="mx-auto h-20 object-contain" />
+        <img src="./src/assets/am-trust.png" alt="AmTrust Ag" class="mx-auto h-20 object-contain" />
+        <img src="./src/assets/first-american.png" alt="First American Title" class="mx-auto h-20 object-contain" />
+        <img src="./src/assets/stewert.png" alt="Stewart" class="mx-auto h-20 object-contain" />
+        <img src="./src/assets/old-public.png" alt="Old Republic Title" class="mx-auto h-20 object-contain hidden md:block" />
+      </div>
+    </div>
+  </section>
+
+  <!-- 5th section -->
+  <section class="w-full bg-[#F7F7F7] px-4">
+    <div class="py-[50px] max-w-[1250px] mx-auto space-y-6">
+      <button
+        class="bg-[var(--primary-color)] text-lg text-white font-semibold px-6 py-3 rounded-full shadow-md hover:bg-black hover:text-white transition-all duration-300 cursor-pointer">
+        Cases
+      </button>
+  
+      <div class="flex sm:flex-row flex-col sm:items-start items-end justify-between ">
+        <div class="lg:w-[40%] sm:w-[60%]">
+          <h2 class="heading">
+            We have handled cases from some of our clients.
+          </h2>
+        </div>
+        <button class="text-lg font-semibold px-6 py-2 ">See more -></button>
+      </div>
+  
+      <div class="flex items-center justify-center lg:flex-row flex-col gap-12">
+        <div class="flex flex-col items-center gap-4 lg:w-[40%]">
+          <div class="lg:w-112 rounded-md overflow-hidden"><img src="src/assets/image 6.png"
+              class="w-full h-full object-cover" alt=""></div>
+          <h2 class="text-[30px] font-bold text-[var(--primary-color)] ">
+            The Case of William Accused Corruption of Money at Gony Bank
+          </h2>
+          <p class="text-[var(--secondary-color)] text-lg font-medium">Lorem ipsum dolor sit amet consectetur. Commodo
+            pulvinar molestie pellentesque urna libero velit porta. Velit pellentesque hac gravida pellentesque est
+            semper. </p>
+          <div class="text-left w-full">
+            <button class="pri-btn">
+              See Details
+            </button>
+          </div>
+        </div>
+  
+  
+        <div class="flex flex-col items-center gap-4 lg:w-[40%]">
+          <div class="lg:w-112 rounded-md overflow-hidden"><img src="src/assets/image 7.png"
+              class="w-full h-full object-cover" alt=""></div>
+          <h2 class="text-[30px] font-bold text-[var(--primary-color)] ">
+            The Case of William Accused Corruption of Money at Gony Bank
+          </h2>
+          <p class="text-[var(--secondary-color)] text-lg font-medium">Lorem ipsum dolor sit amet consectetur. Commodo
+            pulvinar molestie pellentesque urna libero velit porta. Velit pellentesque hac gravida pellentesque est
+            semper. </p>
+          <div class="text-left w-full">
+            <button class="pri-btn">
+              See Details
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- testimonials -->
+  <div class="px-4">
+      <div class="max-w-[1250px] mx-auto py-12 "> 
+        <h2 class="heading text-center">
+          Proof in Results
+        </h2>
+
+        <div class="swiper mySwiper mt-5">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide p-8 bg-white shadow-xl rounded-xl mb-10 space-y-4">
+              <p class="inter font-sm text-[#494949] text-[14px]">“NexCash has transformed the way I manage my personal finances. ”</p>
+              <div class="flex gap-x-5 items-center">
+                <img src="src/assets/Photo by Joshua Rawson-Harris.png" class="rounded-full" alt="">
+                <div class="flex flex-col">
+                  <p class=" font-semibold text-base text-[#333333]">Jane Walliam</p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide p-8 bg-white shadow-xl rounded-xl mb-10 space-y-4">
+              <p class="inter font-sm text-[#494949] text-[14px]">“NexCash has transformed the way I manage my personal finances. ”</p>
+              <div class="flex gap-x-5 items-center">
+                <img src="src/assets/Photo by Joshua Rawson-Harris.png" class="rounded-full" alt="">
+                <div class="flex flex-col">
+                  <p class=" font-semibold text-base text-[#333333]">Jane Walliam</p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide p-8 bg-white shadow-xl rounded-xl mb-10 space-y-4">
+              <p class="inter font-sm text-[#494949] text-[14px]">“NexCash has transformed the way I manage my personal finances. ”</p>
+              <div class="flex gap-x-5 items-center">
+                <img src="src/assets/Photo by Joshua Rawson-Harris.png" class="rounded-full" alt="">
+                <div class="flex flex-col">
+                  <p class=" font-semibold text-base text-[#333333]">Jane Walliam</p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide p-8 bg-white shadow-xl rounded-xl mb-10 space-y-4">
+              <p class="inter font-sm text-[#494949] text-[14px]">“NexCash has transformed the way I manage my personal finances. ”</p>
+              <div class="flex gap-x-5 items-center">
+                <img src="src/assets/Photo by Joshua Rawson-Harris.png" class="rounded-full" alt="">
+                <div class="flex flex-col">
+                  <p class=" font-semibold text-base text-[#333333]">Jane Walliam</p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide p-8 bg-white shadow-xl rounded-xl mb-10 space-y-4">
+              <p class="inter font-sm text-[#494949] text-[14px]">“NexCash has transformed the way I manage my personal finances. ”</p>
+              <div class="flex gap-x-5 items-center">
+                <img src="src/assets/Photo by Joshua Rawson-Harris.png" class="rounded-full" alt="">
+                <div class="flex flex-col">
+                  <p class=" font-semibold text-base text-[#333333]">Jane Walliam</p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide p-8 bg-white shadow-xl rounded-xl mb-10 space-y-4">
+              <p class="inter font-sm text-[#494949] text-[14px]">“NexCash has transformed the way I manage my personal finances. ”</p>
+              <div class="flex gap-x-5 items-center">
+                <img src="src/assets/Photo by Joshua Rawson-Harris.png" class="rounded-full" alt="">
+                <div class="flex flex-col">
+                  <p class=" font-semibold text-base text-[#333333]">Jane Walliam</p>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+          <div class="swiper-pagination mt-5"></div>
+        </div>
+      </div>
+    </div>
+
+  <div id="footer"></div>
+  <script src="./src/main.js" type="module"></script>
+  <script src="./src/swiper.js" type="module"></script>
+</body>
+
+</html>

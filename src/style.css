@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Raleway:ital,wght@0,100..900;1,100..900&family=Sora:wght@100..800&display=swap');
+@import "tailwindcss";
+
+
+body {
+  scroll-behavior: smooth;
+  font-family: "Raleway", sans-serif;
+}
+
+#header {
+  min-height: 120px;
+}
+
+:root {
+  --primary-color: #05314E;
+  --secondary-color: #1E1E1E;
+}
+
+@layer components {
+  .text {
+    @apply mt-4 text-[var(--secondary-color)] text-[20px] font-medium
+  }
+
+  .text-2 {
+    @apply text-[var(--secondary-color)] text-[20px] font-medium
+  }
+
+  .heading {
+    @apply text-[35px] font-bold text-[var(--primary-color)]
+  }
+
+  .pri-btn {
+    @apply bg-[var(--primary-color)] text-white font-semibold px-6 py-3 rounded-full shadow-md hover:bg-black hover:text-white transition-all duration-300 cursor-pointer
+  }
+
+  .sec-btn {
+    @apply bg-[var(--primary-color)] text-lg text-white font-semibold px-6 py-3 rounded-md shadow-md hover:bg-black hover:text-white transition-all duration-300 cursor-pointer flex items-center justify-between gap-2
+  }
+}
+
+
+.swiper-pagination-bullet {
+  width: 10px !important;
+  height: 10px !important;
+  background: #ccc !important;
+  opacity: 1 !important;
+  border-radius: 50% !important;
+  transition: all 0.3s !important;
+}
+
+.swiper-pagination-bullet-active {
+  background: var(--primary-color) !important;
+  width: 40px !important;
+  border-radius: 8px !important;
+}
